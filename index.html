@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Layout</title>
+<meta charset="UTF-8">
+<meta name="viewport"content="width=device-width,inital-scale=1">
+
+<style>
+* {
+	box-sizing: border-box;
+}
+body {
+	font-size: Arial;
+	margin: 0; 
+}
+
+header {
+	padding: 60px;
+	text-align: center;
+	background: #1abc9c;
+	color: white;
+}
+
+.navbar {
+	display: flex;
+	background-color: #333;
+}
+
+.navbar a {
+	color: white;
+	padding: 14px 20px;
+	text-decoration: none;
+	text-align: center;
+}
+
+.navbar a:hover {
+	background-color: #ddd;
+	color: black;
+}
+
+.container {
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.side {
+	flex: 20%;
+	background-color: #f1f1f1;
+	padding: 20px;
+}
+
+.main {
+	flex: 60%;
+	background-color: white;
+	padding: 20px;
+}
+.right {
+	flex: 20%;
+	background-color: #f9f9f9;
+	padding: 20px;
+}
+
+.fakeimg {
+	background-color: #aaa;
+	width: 100%;
+	padding: 20px;
+}
+
+footer {
+	padding: 20px;
+	text-align: center;
+	background: #ddd;
+}
+
+@media screen and (max-width: 700px) {
+	.container, .navbar {
+	flex-direction: column;
+	}
+}
+</style>
+</head>
+<body>
+<div style="background:
+yellow;padding:5px;
+text-align:center;">
+<h4>Ini deskripsi web</h4>
+</div>
+
+<header>
+<h1>MOTO GP</h1>
+<p>Cool <b>Sports</b>
+Car</p>
+</header>
+
+<div class="navbar">
+<a href="#">Beranda</a>
+<a href="#">Produk</a>
+<a href="#">Sales</a>
+<a href="#">Model</a>
+<a href="#">Hubungi</a>
+</div>
+
+<div class="container">
+
+<!-- SIDEBAR -->
+<div class="side">
+<h2>Tentang</h2>
+<h5>LOGO MOTO GP</h5>
+<img src="deler.jpg" alt="header image" style="max-width: 100%; height: 30%">
+
+<p>moto gp merupakan merek terkenal di seluruh dunia</p>
+
+<h3>More Text</h3>
+
+<div class="fakeimg" style="height:60px;">Image</div><br>
+<div class="fakeimg" style="height:60px;">Image</div><br>
+<div class="fakeimg" style="height:60px;">Image</div><br>
+</div>
+
+<!-- KONTEN UTAMA -->
+<div class="main">
+
+<h2>MOTO GP</h2>
+<h5>Sumedang, 25 Mei 2026</h5>
+<img src="motogp.jpg" alt="header image" style="max-width: 100%; height: 30%">
+<p>JENIS MOTOR YG SANGAR DAN ELEGAN</p>
+
+<br>
+
+<h2>MOTO GP Custom</h2>
+<h5>Sumedang, 25 Mei 2026</h5>
+<img src="moto.jpg" alt="header image" style="max-width: 100%; height: 30%">
+<p>MOTO GP DENGAN COSTUM DI BUAT MENARIK</p>
+
+</div>
+<div class="right">
+	<h2>Promo</h2>
+	<img src="wel.jpg" alt="header image" style="max-width: 100%; height: 30%">
+
+	<p>Diskon DP mobil hingga 30%</p>
+	<h3>Kontak</h3>
+	<p>0812-xxxx-xxxx</p>
+
+	<img src="OIP.webp" alt="header image" style="max-width: 100%; height: 30%">
+
+	</div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+	&copy;2026.MOTO GP. All Right Reserved.
+</footer>
+
+</body>
+</html>
